@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ciudad en Movimiento: Plataforma digital que centraliza horarios, rutas, ciclovías y transporte público urbano.">
+    <title>Ciudad en Movimiento | Movilidad Urbana Inteligente</title>
+    <!-- Enlace a la hoja de estilos local -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- ================= 1. HEADER ================= -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#inicio" class="logo" aria-label="Inicio Ciudad en Movimiento">
+                <span class="logo-icon" aria-hidden="true">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                    </svg>
+                </span>
+                <span class="logo-text">Ciudad en <strong>Movimiento</strong></span>
+            </a>
+
+            <!-- Botón hamburguesa para dispositivos móviles -->
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav" id="nav-menu" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                    <li><a href="#contacto" class="nav-link btn-nav">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================= 2. HERO ================= -->
+        <section class="hero" id="inicio">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge">Movilidad urbana centralizada</span>
+                    <h1 class="hero-title">Mejora la experiencia de tu recorrido</h1>
+                    <p class="hero-description">Conecta con transportes y recorridos seguros. Consulta horarios, tarifas, ciclovías e incidentes en tiempo real desde un solo lugar.</p>
+                    <div class="hero-actions">
+                        <a href="#servicios" class="btn btn-primary">Comenzar ahora</a>
+                        <a href="#beneficios" class="btn btn-outline">Conocer más</a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <!-- Nota: Puedes reemplazar el src por 'assets/images/hero-transporte.jpg' cuando agregues tu imagen local -->
+                    <img 
+                        src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80" 
+                        alt="Autobús de transporte público moderno circulando por una avenida urbana segura y ordenada" 
+                        class="hero-image"
+                        loading="eager"
+                    >
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 3. SERVICIOS ================= -->
+        <section class="services section" id="servicios">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Nuestros Servicios</h2>
+                    <p class="section-subtitle">Integramos todas las alternativas de desplazamiento urbano para que elijas la ruta más rápida, económica y sostenible.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Tarjeta 1 -->
+                    <article class="card service-card">
+                        <div class="card-icon icon-blue" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M8 6v6"></path><path d="M15 6v6"></path><path d="M2 12h19.6"></path>
+                                <path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"></path>
+                                <circle cx="7" cy="18" r="2"></circle><path d="M9 18h5"></path><circle cx="16" cy="18" r="2"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Transporte público metropolitano</h3>
+                        <p class="card-text">Horarios actualizados, tarifas oficiales, paradas autorizadas y alertas de desvíos en tiempo real.</p>
+                    </article>
+
+                    <!-- Tarjeta 2 -->
+                    <article class="card service-card">
+                        <div class="card-icon icon-green" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="5" r="1"></circle><path d="m9 20 3-6 3 6"></path>
+                                <path d="m6 8 6 2 6-2"></path><path d="M12 10v4"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Corredores peatonales</h3>
+                        <p class="card-text">Rutas caminables iluminadas, accesibles y seguras con tiempos estimados de traslado entre zonas clave.</p>
+                    </article>
+
+                    <!-- Tarjeta 3 -->
+                    <article class="card service-card">
+                        <div class="card-icon icon-blue" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="18.5" cy="17.5" r="3.5"></circle><circle cx="5.5" cy="17.5" r="3.5"></circle>
+                                <circle cx="15" cy="5" r="1"></circle><path d="M12 17.5V14l-3-3 4-3 2 3h2"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Ciclovías</h3>
+                        <p class="card-text">Mapa interactivo de vías exclusivas para ciclistas, estado del pavimento e interconexiones seguras.</p>
+                    </article>
+
+                    <!-- Tarjeta 4 -->
+                    <article class="card service-card">
+                        <div class="card-icon icon-green" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                <path d="m9 12 2 2 4-4"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Estaciones de bicicletas públicas</h3>
+                        <p class="card-text">Disponibilidad inmediata de unidades y anclajes libres en cada estación cercana a tu ubicación.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 4. BENEFICIOS ================= -->
+        <section class="benefits section bg-light" id="beneficios">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">¿Por qué usar Ciudad en Movimiento?</h2>
+                    <p class="section-subtitle">Eliminamos la fragmentación de información para acompañarte antes, durante y al llegar a tu destino.</p>
+                </div>
+
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <div class="benefit-number">01</div>
+                        <div class="benefit-content">
+                            <h3>Encuentra transporte fácilmente</h3>
+                            <p>Ubica al instante los paraderos, estaciones y rutas disponibles alrededor de tu punto de partida.</p>
+                        </div>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-number">02</div>
+                        <div class="benefit-content">
+                            <h3>Compara diferentes servicios</h3>
+                            <p>Evalúa tiempos de viaje, costos y nivel de ocupación entre buses, bicicletas y trayectos peatonales.</p>
+                        </div>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-number">03</div>
+                        <div class="benefit-content">
+                            <h3>Accede a información centralizada</h3>
+                            <p>Olvídate de buscar en múltiples portales o redes no oficiales; toda la red metropolitana está unificada aquí.</p>
+                        </div>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-number">04</div>
+                        <div class="benefit-content">
+                            <h3>Contacta rápidamente con profesionales y recorridos seguros</h3>
+                            <p>Conecta con transporte vecinal verificado y canales de asistencia vial ante cualquier imprevisto.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 5. NOSOTROS ================= -->
+        <section class="about section" id="nosotros">
+            <div class="container about-container">
+                <div class="about-image-wrapper">
+                    <!-- Nota: Puedes reemplazar el src por 'assets/images/nosotros-movilidad.jpg' cuando agregues tu imagen local -->
+                    <img 
+                        src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=80" 
+                        alt="Personas desplazándose en bicicleta por una ciclovía urbana rodeada de áreas verdes" 
+                        class="about-image"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="about-content">
+                    <span class="badge badge-green">Nuestro Propósito</span>
+                    <h2 class="section-title text-left">Transformamos la forma en que te mueves por la ciudad</h2>
+                    <p class="about-text">
+                        <strong>Ciudad en Movimiento</strong> nace para resolver la desinformación y las demoras causadas por datos dispersos en tableros físicos y portales aislados. 
+                    </p>
+                    <p class="about-text">
+                        Nuestro propósito es democratizar el acceso a una movilidad urbana eficiente, sostenible y segura, articulando una experiencia integral que empodera a cada ciudadano para tomar mejores decisiones en sus desplazamientos diarios.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-value">100%</span>
+                            <span class="stat-label">Información verificada</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">24/7</span>
+                            <span class="stat-label">Monitoreo de rutas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 6. CONTACTO ================= -->
+        <section class="contact section bg-light" id="contacto">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <h2 class="section-title text-left">¿Necesitas orientación sobre tu ruta?</h2>
+                    <p class="contact-description">
+                        Completa el formulario y nuestro equipo de asistencia urbana te ayudará a planificar tu recorrido o resolver dudas sobre los servicios disponibles.
+                    </p>
+                    <ul class="contact-details">
+                        <li><strong>Atención ciudadana:</strong> Lunes a Domingo, 06:00 - 23:00 hrs</li>
+                        <li><strong>Soporte digital:</strong> contacto@ciudadenmovimiento.org</li>
+                        <li><strong>Cobertura:</strong> Red Metropolitana y Corredores Vecinales</li>
+                    </ul>
+                </div>
+
+                <div class="card contact-form-card">
+                    <form id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo *</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ej. María Fernanda López" required>
+                            <small class="error-message" id="error-nombre"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Correo electrónico *</label>
+                            <input type="email" id="email" name="email" placeholder="Ej. maria.lopez@correo.com" required>
+                            <small class="error-message" id="error-email"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="servicio">Servicio de interés *</label>
+                            <select id="servicio" name="servicio" required>
+                                <option value="">Selecciona una opción...</option>
+                                <option value="transporte-publico">Transporte público metropolitano</option>
+                                <option value="corredores-peatonales">Corredores peatonales</option>
+                                <option value="ciclovias">Ciclovías</option>
+                                <option value="bicicletas-publicas">Estaciones de bicicletas públicas</option>
+                                <option value="transporte-vecinal">Servicios de transporte vecinal</option>
+                            </select>
+                            <small class="error-message" id="error-servicio"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje *</label>
+                            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos tu consulta, ruta de interés o sugerencia..." required></textarea>
+                            <small class="error-message" id="error-mensaje"></small>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Enviar solicitud</button>
+
+                        <!-- Mensaje de confirmación dinámico -->
+                        <div class="form-success" id="form-success" role="status" aria-live="polite" hidden>
+                            ¡Solicitud enviada con éxito! Nos pondremos en contacto contigo a la brevedad.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= 7. FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="footer-logo">Ciudad en <strong>Movimiento</strong></span>
+                <p class="footer-tagline">Movilidad urbana eficiente, segura y accesible para todos.</p>
+            </div>
+
+            <div class="footer-social">
+                <a href="#" aria-label="Síguenos en Facebook" class="social-link">Facebook</a>
+                <a href="#" aria-label="Síguenos en X (Twitter)" class="social-link">X / Twitter</a>
+                <a href="#" aria-label="Síguenos en Instagram" class="social-link">Instagram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="current-year"></span> Ciudad en Movimiento. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Enlace al archivo JavaScript local -->
+    <script src="js/main.js"></script>
+</body>
+</html>
